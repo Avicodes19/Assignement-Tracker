@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env*
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/
+freebuff.wrangler.jsonc
+freebuff.open-next.config.ts
